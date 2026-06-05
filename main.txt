@@ -1,3 +1,4 @@
 void main(){
 int i=5;
+double p=2.5;
 }
